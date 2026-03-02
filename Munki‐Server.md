@@ -34,8 +34,4 @@ https://github.com/munki/munki/releases/latest
 1. Beim «Repo access plugin» einfach wieder Enter drücken.
 
 
-```bash
-sudo defaults write /Library/Preferences/ManagedInstalls SoftwareRepoURL "http://localhost/munki_repo"
-```
-
 
